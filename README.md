@@ -43,6 +43,7 @@ When prompted, enter the starting URL you wish to automate.
 ## Project Structure
 
 - `final_generalized_automation.py`: The core automation script.
+- `vplink_specialized_automation.py`: A specialized script optimized specifically for the VPLINK redirection flow.
 - `navigation_report.md`: Detailed documentation of the navigation flow logic.
 - `interaction_flow.md`: Technical breakdown of the step-by-step actions.
 
